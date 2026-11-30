@@ -27,8 +27,8 @@ importers:
         specifier: ^16.2.0
         version: 16.2.0
       mixpanel:
-        specifier: ^0.24.0
-        version: 0.24.0
+        specifier: ^0.25.0
+        version: 0.25.0
       semver:
         specifier: ^7.8.6
         version: 7.8.6
@@ -1316,8 +1316,8 @@ packages:
     resolution: {integrity: sha512-tEBHqDnIoM/1rXME1zgka9g6Q2lcoCkxHLuc7ODJ5BxbP5d4c2Z5cGgtXAku59200Cx7diuHTOYfSBD8n6mm8A==}
     engines: {node: '>=16 || 14 >=14.17'}
 
-  mixpanel@0.24.0:
-    resolution: {integrity: sha512-R3auZjj9ldYfAH35A+7GMPJaUWcQ4eIjPDprv023fDH1M7OZuA6RZRGE2vj0MRyOWueH/PkjuHdVmDfvtVniLA==}
+  mixpanel@0.25.0:
+    resolution: {integrity: sha512-3sZaoGLwiSNc7S8/HjFivbjjR35dHLj1iPAJYDndVbo9rfqKMPhYaiJqi4sNQLLcTC3dCee5JCYPfgj1WrJJZA==}
     engines: {node: '>=10.0'}
 
   mocha@12.0.3:
@@ -2909,7 +2909,7 @@ snapshots:
 
   minipass@7.1.3: {}
 
-  mixpanel@0.24.0:
+  mixpanel@0.25.0:
     dependencies:
       https-proxy-agent: 7.0.6
       json-logic-js: 2.0.5

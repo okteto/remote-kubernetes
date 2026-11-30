@@ -169,7 +169,7 @@
     "find-process": "^2.1.1",
     "get-port": "^7.2.0",
     "got": "^16.2.0",
-    "mixpanel": "^0.24.0",
+    "mixpanel": "^0.25.0",
     "semver": "^7.8.6",
     "tcp-ping": "^0.1.1",
     "yaml": "^2.9.1"
