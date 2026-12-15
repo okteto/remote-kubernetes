@@ -161,7 +161,7 @@
 
 ## 0.4.1
 - Support for [Okteto CLI 2.0](https://www.okteto.com/blog/announcing-the-launch-of-okteto-cli-2-0/).
-- You can know [set up a context](https://www.okteto.com/docs/reference/cli/#context) that will be applied to all commands, independently of your kubernetes context.
+- You can know [set up a context](https://www.okteto.com/docs/reference/okteto-cli/#context) that will be applied to all commands, independently of your kubernetes context.
 - New commands to deploy and delete your development environment, and to set the default namespace for Okteto commands.
 - Option to enable/disable Remote-SSH mode.
 - Enable SSH-RSA keys for the SSH host created by okteto.
